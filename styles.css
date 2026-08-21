@@ -1,0 +1,193 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background-color: #ffffff;
+}
+
+/* Header principal */
+.header {
+  border-bottom: 1px solid #e0e0e0;
+  padding: 8px 24px 0 24px;
+}
+
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  height: 56px;
+}
+
+/* 1. Sección Logo */
+.logo-container {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-width: 200px;
+}
+
+.logo {
+  width: 28px;
+  height: 28px;
+}
+
+.brand-title {
+  font-size: 16px;
+  color: #3c4043;
+  font-weight: 500;
+}
+
+/* 2. Barra de Búsqueda Integrada */
+.search-container {
+  display: flex;
+  align-items: center;
+  background-color: #f1f3f4;
+  border-radius: 8px;
+  padding: 8px 16px;
+  width: 100%;
+  max-width: 480px;
+}
+
+.search-icon {
+  font-size: 14px;
+  color: #5f6368;
+  margin-right: 12px;
+}
+
+.search-container input {
+  border: none;
+  background: transparent;
+  outline: none;
+  width: 100%;
+  font-size: 14px;
+  color: #3c4043;
+}
+
+/* 3. Menú de Usuario (Derecha) */
+.user-menu {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 200px;
+  justify-content: flex-end;
+}
+
+.icon-btn {
+  background: none;
+  border: none;
+  font-size: 18px;
+  color: #5f6368;
+  cursor: pointer;
+  padding: 6px;
+  border-radius: 50%;
+}
+
+.profile-avatar {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background-color: #5b3a29; /* Reemplazar con imagen de perfil si deseas */
+  cursor: pointer;
+}
+
+/* 4. Sub-Navegación (Pestañas) */
+.sub-nav {
+  margin-top: 12px;
+}
+
+.sub-nav ul {
+  display: flex;
+  list-style: none;
+  gap: 24px;
+}
+
+.sub-nav a {
+  text-decoration: none;
+  color: #5f6368;
+  font-size: 14px;
+  padding-bottom: 8px;
+  display: inline-block;
+}
+
+.sub-nav a.active {
+  color: #1a73e8;
+  font-weight: 500;
+  border-bottom: 3px solid #1a73e8;
+}
+
+.hero {
+  padding: 24px;
+  text-align: center;
+}
+
+/* Base de la tarjeta */
+.card-btn {
+  background-color: #f6ebebb6;
+  border: 1px solid #e0e0e0;
+  border-radius: 16px;
+  padding: 16px;
+  width: 280px;
+  text-align: left;
+  cursor: pointer;
+  outline: none;
+  
+  /* Transición suave para los efectos */
+  transition: all 0.2s ease-in-out;
+}
+
+/* Efecto al pasar el cursor (Hover) */
+.card-btn:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+  border-color: #d0d0d0;
+}
+
+/* Efecto al hacer clic (Active / Press) */
+.card-btn:active {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Estilos de contenido */
+.card-image img {
+  width: 100%;
+  border-radius: 8px;
+}
+
+.card-content h3 {
+  font-size: 16px;
+  color: #202124;
+  margin: 12px 0 6px 0;
+}
+
+.card-content p {
+  font-size: 13px;
+  color: #5f6368;
+  line-height: 1.4;
+}
+
+.extension-icon {
+ width: 50px;
+}
+
+.extension-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 8px;
+}
+
+.card-container {
+  display: flex;
+  justify-content: center;     /* Alinea las tarjetas horizontalmente en el centro */
+  align-items: center;         /* Alinea las tarjetas verticalmente */
+  gap: 20px;                   /* Espaciado uniforme entre cada tarjeta */
+  max-width: 1200px;           /* Limita el ancho máximo del contenedor */
+  margin: 0 auto 24px auto;    /* 'margin: 0 auto' centra todo el contenedor dentro del 'main' */
+  padding: 0 16px;
+}
